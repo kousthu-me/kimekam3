@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="KIMEKAM: Where ancient Ayurvedic wisdom meets futuristic beauty science."/>
+  <title>KIMEKAM | Ayurvedic Beauty Reimagined</title>
+
+  <!-- Tailwind CSS via CDN (with future-compatible config) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'herbal-green': '#2E5E4E',
+            'moss': '#4A7C59',
+            'earth-brown': '#6B5840',
+            'gold-accent': '#D4AF37',
+            'cream': '#F8F4E9',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Cormorant Garamond', 'serif'],
+          },
+          animation: {
+            'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'float': 'float 6s ease-in-out infinite',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-15px)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f9f7f2;
+      overflow-x: hidden;
+    }
+    h1, h2, h3 {
+      font-family: 'Cormorant Garamond', serif;
+    }
+    .glass-card {
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      background: rgba(255, 255, 255, 0.25);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 16px;
+    }
+  </style>
+</head>
+<body class="text-gray-800">
+
+  <!-- Hero Section -->
+  <section class="relative min-h-screen flex items-center justify-center overflow-hidden px-4 bg-gradient-to-br from-herbal-green to-earth-brown text-cream">
+    <!-- Floating herbal elements (static SVG placeholders) -->
+    <div class="absolute top-20 left-10 w-16 h-16 animate-float opacity-70">
+      <svg viewBox="0 0 100 100" class="w-full h-full text-cream/30">
+        <path fill="currentColor" d="M50,10 Q70,20 60,40 Q80,50 50,60 Q20,50 30,40 Q20,20 50,10Z"/>
+      </svg>
+    </div>
+    <div class="absolute bottom-32 right-16 w-12 h-12 animate-float animation-delay-2000 opacity-60">
+      <svg viewBox="0 0 100 100" class="w-full h-full text-gold-accent/20">
+        <circle cx="50" cy="50" r="30" fill="none" stroke="currentColor" stroke-width="8"/>
+      </svg>
+    </div>
+
+    <div class="relative z-10 max-w-3xl text-center">
+      <h1 class="text-5xl md:text-7xl font-light mb-6 tracking-wide">KIMEKAM</h1>
+      <p class="text-xl md:text-2xl mb-10 font-light opacity-90">Where ancient Ayurveda meets tomorrow’s beauty science.</p>
+      
+      <div class="flex flex-col sm:flex-row justify-center gap-4">
+        <a href="products.html" 
+           class="px-8 py-3 bg-cream text-herbal-green font-medium rounded-full hover:bg-opacity-90 transition-all duration-300 shadow-lg hover:shadow-xl">
+          View Products
+        </a>
+        <a href="about.html" 
+           class="px-8 py-3 border-2 border-cream text-cream font-medium rounded-full hover:bg-cream hover:text-herbal-green transition-all duration-300">
+          About KIMEKAM
+        </a>
+      </div>
+    </div>
+
+    <!-- Subtle glow at center -->
+    <div class="absolute inset-0 flex items-center justify-center">
+      <div class="w-[500px] h-[500px] rounded-full bg-gold-accent/5 blur-3xl"></div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="py-20 px-4 bg-cream">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl md:text-4xl text-center font-medium mb-16 text-herbal-green">Featured Formulations</h2>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+        <!-- Product 1 -->
+        <div class="glass-card p-6 transition-all duration-500 hover:scale-[1.02] hover:shadow-2xl cursor-pointer group">
+          <div class="h-48 bg-gradient-to-r from-moss to-herbal-green rounded-xl mb-4 flex items-center justify-center text-cream/20 text-5xl group-hover:animate-pulse-slow">
+            🌿
+          </div>
+          <h3 class="text-2xl mb-2 text-earth-brown">Radiance Elixir</h3>
+          <p class="text-gray-600 mb-4">Turmeric, Ashwagandha & Saffron infusion for luminous skin.</p>
+          <span class="inline-block text-gold-accent font-medium">Discover →</span>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="glass-card p-6 transition-all duration-500 hover:scale-[1.02] hover:shadow-2xl cursor-pointer group">
+          <div class="h-48 bg-gradient-to-r from-herbal-green to-moss rounded-xl mb-4 flex items-center justify-center text-cream/20 text-5xl group-hover:animate-pulse-slow">
+            🌸
+          </div>
+          <h3 class="text-2xl mb-2 text-earth-brown">Harmony Serum</h3>
+          <p class="text-gray-600 mb-4">Neem, Tulsi & Rose extract for balanced clarity.</p>
+          <span class="inline-block text-gold-accent font-medium">Discover →</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ayurveda Philosophy -->
+  <section class="py-20 px-4 bg-gradient-to-r from-herbal-green to-moss text-cream">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl md:text-4xl mb-6">Time-Honored Wisdom, Reimagined</h2>
+      <p class="text-lg opacity-90 max-w-2xl mx-auto">
+        Rooted in 5,000 years of Ayurvedic tradition, KIMEKAM blends sacred botanicals with precision science to create beauty that nourishes from within.
+      </p>
+      <div class="mt-10 flex justify-center space-x-8">
+        <div class="text-center">
+          <div class="w-16 h-16 rounded-full bg-cream/20 flex items-center justify-center mx-auto mb-2">🌱</div>
+          <p>Pure Ingredients</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 rounded-full bg-cream/20 flex items-center justify-center mx-auto mb-2">🔬</div>
+          <p>Modern Science</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 rounded-full bg-cream/20 flex items-center justify-center mx-auto mb-2">💫</div>
+          <p>Holistic Glow</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 px-4 bg-earth-brown text-cream text-center text-sm">
+    <p>© 2026 KIMEKAM. Crafted with nature, inspired by the future.</p>
+    <p class="mt-2">
+      <a href="index.html" class="hover:underline mx-2">Home</a> |
+      <a href="about.html" class="hover:underline mx-2">About</a> |
+      <a href="products.html" class="hover:underline mx-2">Products</a> |
+      <a href="contact.html" class="hover:underline mx-2">Contact</a>
+    </p>
+  </footer>
+
+  <!-- Optional: Lightweight GSAP or Framer via CDN (for future scroll animations) -->
+  <!-- For now, using pure CSS for performance -->
+
+</body>
+</html>

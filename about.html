@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Discover the story of KIMEKAM: where Ayurvedic heritage meets cutting-edge beauty innovation."/>
+  <title>About KIMEKAM | Ayurvedic Beauty Reimagined</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'herbal-green': '#2E5E4E',
+            'moss': '#4A7C59',
+            'earth-brown': '#6B5840',
+            'gold-accent': '#D4AF37',
+            'cream': '#F8F4E9',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Cormorant Garamond', 'serif'],
+          },
+          animation: {
+            'fade-in': 'fadeIn 1s ease-out forwards',
+            'slide-up': 'slideUp 1s ease-out forwards',
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: 0 },
+              '100%': { opacity: 1 }
+            },
+            slideUp: {
+              '0%': { transform: 'translateY(30px)', opacity: 0 },
+              '100%': { transform: 'translateY(0)', opacity: 1 }
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f9f7f2;
+      overflow-x: hidden;
+    }
+    h1, h2, h3 {
+      font-family: 'Cormorant Garamond', serif;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    /* JS will add .animate on scroll */
+  </style>
+</head>
+<body class="text-gray-800">
+
+  <!-- Navigation Back to Home -->
+  <header class="py-6 px-4">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <a href="index.html" class="text-2xl font-light tracking-wide text-herbal-green">KIMEKAM</a>
+      <nav>
+        <a href="index.html" class="text-sm hover:underline">← Back to Home</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="relative py-20 px-4 bg-gradient-to-r from-moss to-herbal-green text-cream">
+    <div class="max-w-4xl mx-auto text-center relative z-10">
+      <h1 class="text-4xl md:text-6xl font-light mb-6">Our Essence</h1>
+      <p class="text-xl opacity-90 max-w-2xl mx-auto">
+        Born from ancient scrolls, refined by modern science.
+      </p>
+    </div>
+    <div class="absolute inset-0 flex items-center justify-center">
+      <div class="w-[400px] h-[400px] rounded-full bg-gold-accent/5 blur-3xl"></div>
+    </div>
+  </section>
+
+  <!-- Brand Story -->
+  <section class="py-20 px-4 bg-cream">
+    <div class="max-w-5xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl md:text-4xl text-herbal-green mb-6 font-medium reveal" data-animate>Rooted in Tradition</h2>
+          <p class="text-gray-700 mb-4 reveal" data-animate>
+            KIMEKAM draws from the timeless wisdom of Ayurveda—India’s 5,000-year-old holistic healing system. Our formulations honor classical texts like the Charaka Samhita, using only ethically wild-harvested or organically grown herbs.
+          </p>
+          <p class="text-gray-700 reveal" data-animate>
+            Every ingredient is chosen not just for its surface effect, but for its ability to restore balance (dosha harmony) within.
+          </p>
+        </div>
+        <div class="flex justify-center reveal" data-animate>
+          <div class="w-64 h-64 rounded-2xl bg-gradient-to-br from-herbal-green/10 to-moss/10 border border-herbal-green/20 flex items-center justify-center text-6xl">
+            📜
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Innovation Section -->
+  <section class="py-20 px-4 bg-gradient-to-l from-herbal-green to-moss text-cream">
+    <div class="max-w-5xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div class="order-last md:order-first flex justify-center reveal" data-animate>
+          <div class="w-64 h-64 rounded-2xl bg-cream/10 border border-cream/30 flex items-center justify-center text-6xl">
+            🧪
+          </div>
+        </div>
+        <div>
+          <h2 class="text-3xl md:text-4xl mb-6 font-medium reveal" data-animate>Elevated by Science</h2>
+          <p class="mb-4 reveal" data-animate>
+            While our roots are ancient, our methods are precise. We use cold-extraction, nano-emulsification, and bioavailability testing to ensure every drop delivers maximum potency without synthetic additives.
+          </p>
+          <p class="reveal" data-animate>
+            The result? Formulas that feel luxurious, perform effectively, and align with your body’s natural intelligence.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline (Simplified Vertical) -->
+  <section class="py-20 px-4 bg-cream">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl text-center text-herbal-green mb-16 font-medium">Our Journey</h2>
+      
+      <div class="relative pl-8 border-l-2 border-herbal-green/30 space-y-12">
+        <!-- 2020 -->
+        <div class="reveal" data-animate>
+          <span class="absolute -left-10 w-5 h-5 rounded-full bg-gold-accent border-2 border-white shadow"></span>
+          <h3 class="text-xl text-earth-brown font-medium">2020</h3>
+          <p class="text-gray-700 mt-1">Research begins in Kerala’s herbal forests with Ayurvedic vaidyas (healers).</p>
+        </div>
+        
+        <!-- 2023 -->
+        <div class="reveal" data-animate>
+          <span class="absolute -left-10 w-5 h-5 rounded-full bg-gold-accent border-2 border-white shadow"></span>
+          <h3 class="text-xl text-earth-brown font-medium">2023</h3>
+          <p class="text-gray-700 mt-1">First lab prototypes developed in collaboration with cosmetic chemists.</p>
+        </div>
+        
+        <!-- 2025 -->
+        <div class="reveal" data-animate>
+          <span class="absolute -left-10 w-5 h-5 rounded-full bg-gold-accent border-2 border-white shadow"></span>
+          <h3 class="text-xl text-earth-brown font-medium">2025</h3>
+          <p class="text-gray-700 mt-1">KIMEKAM launches with two hero products, blending ritual and results.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Founder Note -->
+  <section class="py-20 px-4 bg-gradient-to-r from-earth-brown to-herbal-green text-cream">
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="w-24 h-24 rounded-full bg-cream/20 flex items-center justify-center mx-auto mb-6 text-3xl">🧘‍♀️</div>
+      <blockquote class="text-xl italic mb-6 max-w-2xl mx-auto reveal" data-animate>
+        “Beauty isn’t about masking—it’s about revealing your truest, most balanced self.”
+      </blockquote>
+      <p class="font-medium reveal" data-animate>— Founder, KIMEKAM</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 px-4 bg-earth-brown text-cream text-center text-sm">
+    <p>© 2026 KIMEKAM. Crafted with nature, inspired by the future.</p>
+    <p class="mt-2">
+      <a href="index.html" class="hover:underline mx-2">Home</a> |
+      <a href="about.html" class="hover:underline mx-2">About</a> |
+      <a href="products.html" class="hover:underline mx-2">Products</a> |
+      <a href="contact.html" class="hover:underline mx-2">Contact</a>
+    </p>
+  </footer>
+
+  <!-- Scroll Reveal Script -->
+  <script>
+    // Simple scroll-reveal for static sites
+    document.addEventListener('DOMContentLoaded', () => {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.animation = 'fadeIn 0.8s ease-out forwards';
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      document.querySelectorAll('.reveal').forEach(el => {
+        observer.observe(el);
+      });
+    });
+  </script>
+
+</body>
+</html>

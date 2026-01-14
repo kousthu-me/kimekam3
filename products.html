@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Discover KIMEKAM’s Ayurvedic beauty formulations: Radiance Elixir & Harmony Serum."/>
+  <title>Products | KIMEKAM</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'herbal-green': '#2E5E4E',
+            'moss': '#4A7C59',
+            'earth-brown': '#6B5840',
+            'gold-accent': '#D4AF37',
+            'cream': '#F8F4E9',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Cormorant Garamond', 'serif'],
+          },
+          animation: {
+            'glow-pulse': 'glowPulse 3s ease-in-out infinite alternate',
+          },
+          keyframes: {
+            glowPulse: {
+              '0%': { boxShadow: '0 0 10px rgba(212, 175, 55, 0.3)' },
+              '100%': { boxShadow: '0 0 25px rgba(212, 175, 55, 0.6)' }
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f9f7f2;
+    }
+    h1, h2, h3 {
+      font-family: 'Cormorant Garamond', serif;
+    }
+    .product-card {
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-8px);
+    }
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.6);
+      z-index: 1000;
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+    .modal.active {
+      display: flex;
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .modal-content {
+      background: white;
+      border-radius: 20px;
+      max-width: 600px;
+      width: 90%;
+      margin: auto;
+      padding: 2rem;
+      position: relative;
+      transform: scale(0.9);
+      animation: modalPop 0.4s forwards;
+    }
+    @keyframes modalPop {
+      to { transform: scale(1); }
+    }
+    .close-modal {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: #aaa;
+      transition: color 0.2s;
+    }
+    .close-modal:hover {
+      color: #333;
+    }
+  </style>
+</head>
+<body class="text-gray-800">
+
+  <!-- Navigation -->
+  <header class="py-6 px-4">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <a href="index.html" class="text-2xl font-light tracking-wide text-herbal-green">KIMEKAM</a>
+      <nav>
+        <a href="index.html" class="text-sm hover:underline">← Back to Home</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="py-16 px-4 bg-gradient-to-r from-moss to-herbal-green text-cream text-center">
+    <h1 class="text-4xl md:text-5xl font-light mb-4">Our Formulations</h1>
+    <p class="text-lg opacity-90 max-w-2xl mx-auto">
+      Two sacred blends. Infinite radiance.
+    </p>
+  </section>
+
+  <!-- Products Grid -->
+  <section class="py-20 px-4 bg-cream">
+    <div class="max-w-5xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+
+        <!-- Product 1: Radiance Elixir -->
+        <div 
+          class="product-card bg-white rounded-2xl overflow-hidden shadow-lg cursor-pointer group"
+          onclick="openModal('elixir')"
+        >
+          <div class="h-64 bg-gradient-to-br from-amber-50 to-orange-50 flex items-center justify-center relative">
+            <span class="text-6xl">✨</span>
+            <div class="absolute inset-0 bg-gradient-to-t from-herbal-green/5 to-transparent"></div>
+          </div>
+          <div class="p-6">
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="text-2xl text-earth-brown mb-2">Radiance Elixir</h3>
+                <p class="text-gray-600 text-sm">For luminous, even-toned skin</p>
+              </div>
+              <span class="text-gold-accent font-medium">₹2,450</span>
+            </div>
+            <p class="mt-4 text-gray-700 text-sm">
+              A golden infusion of saffron, turmeric, and ashwagandha to awaken your inner glow.
+            </p>
+            <div class="mt-4 inline-block text-gold-accent font-medium group-hover:underline">View Details →</div>
+          </div>
+        </div>
+
+        <!-- Product 2: Harmony Serum -->
+        <div 
+          class="product-card bg-white rounded-2xl overflow-hidden shadow-lg cursor-pointer group"
+          onclick="openModal('serum')"
+        >
+          <div class="h-64 bg-gradient-to-br from-teal-50 to-emerald-50 flex items-center justify-center relative">
+            <span class="text-6xl">🌿</span>
+            <div class="absolute inset-0 bg-gradient-to-t from-moss/5 to-transparent"></div>
+          </div>
+          <div class="p-6">
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="text-2xl text-earth-brown mb-2">Harmony Serum</h3>
+                <p class="text-gray-600 text-sm">For calm, clarified skin</p>
+              </div>
+              <span class="text-gold-accent font-medium">₹2,200</span>
+            </div>
+            <p class="mt-4 text-gray-700 text-sm">
+              Neem, tulsi, and rose work in synergy to restore balance and clarity.
+            </p>
+            <div class="mt-4 inline-block text-gold-accent font-medium group-hover:underline">View Details →</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Modals -->
+  <!-- Radiance Elixir Modal -->
+  <div id="elixir-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal" onclick="closeModal('elixir')">&times;</span>
+      <h2 class="text-3xl text-herbal-green mb-4">Radiance Elixir</h2>
+      <p class="text-gray-700 mb-6">
+        Inspired by royal Ayurvedic rasayanas, this elixir delivers deep nourishment and luminosity.
+      </p>
+      
+      <h3 class="font-medium text-earth-brown mb-2">Key Ingredients</h3>
+      <ul class="list-disc pl-5 mb-6 space-y-1 text-gray-700">
+        <li><strong>Saffron (Kesar)</strong> – Brightens and evens tone</li>
+        <li><strong>Turmeric (Haridra)</strong> – Anti-inflammatory, antioxidant</li>
+        <li><strong>Ashwagandha</strong> – Reduces stress-induced dullness</li>
+        <li><strong>Coconut Nectar Base</strong> – Enhances absorption</li>
+      </ul>
+
+      <h3 class="font-medium text-earth-brown mb-2">Ritual Use</h3>
+      <p class="text-gray-700 mb-6">
+        Apply 3 drops to cleansed face each evening. Massage upward in circular motions. Follow with moisturizer.
+      </p>
+
+      <div class="flex justify-between items-center">
+        <span class="text-xl font-medium text-gold-accent">₹2,450</span>
+        <button class="px-6 py-2 bg-herbal-green text-cream rounded-full hover:bg-opacity-90 transition">
+          Pre-Order Now
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Harmony Serum Modal -->
+  <div id="serum-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal" onclick="closeModal('serum')">&times;</span>
+      <h2 class="text-3xl text-herbal-green mb-4">Harmony Serum</h2>
+      <p class="text-gray-700 mb-6">
+        A balancing serum for reactive or congested skin, rooted in pitta-pacifying herbs.
+      </p>
+      
+      <h3 class="font-medium text-earth-brown mb-2">Key Ingredients</h3>
+      <ul class="list-disc pl-5 mb-6 space-y-1 text-gray-700">
+        <li><strong>Neem</strong> – Purifies and clarifies</li>
+        <li><strong>Tulsi (Holy Basil)</strong> – Calms irritation</li>
+        <li><strong>Rose Water</strong> – Soothes and hydrates</li>
+        <li><strong>Aloe Vera Gel</strong> – Lightweight moisture barrier</li>
+      </ul>
+
+      <h3 class="font-medium text-earth-brown mb-2">Ritual Use</h3>
+      <p class="text-gray-700 mb-6">
+        Use morning and night after cleansing. Press gently into skin—do not rinse.
+      </p>
+
+      <div class="flex justify-between items-center">
+        <span class="text-xl font-medium text-gold-accent">₹2,200</span>
+        <button class="px-6 py-2 bg-moss text-cream rounded-full hover:bg-opacity-90 transition">
+          Pre-Order Now
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="py-8 px-4 bg-earth-brown text-cream text-center text-sm">
+    <p>© 2026 KIMEKAM. Crafted with nature, inspired by the future.</p>
+    <p class="mt-2">
+      <a href="index.html" class="hover:underline mx-2">Home</a> |
+      <a href="about.html" class="hover:underline mx-2">About</a> |
+      <a href="products.html" class="hover:underline mx-2">Products</a> |
+      <a href="contact.html" class="hover:underline mx-2">Contact</a>
+    </p>
+  </footer>
+
+  <!-- Modal JS -->
+  <script>
+    function openModal(product) {
+      document.getElementById(`${product}-modal`).classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal(product) {
+      document.getElementById(`${product}-modal`).classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    // Close on outside click
+    document.querySelectorAll('.modal').forEach(modal => {
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal(modal.id.replace('-modal', ''));
+      });
+    });
+
+    // Escape key to close
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        document.querySelectorAll('.modal.active').forEach(modal => {
+          const product = modal.id.replace('-modal', '');
+          closeModal(product);
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>
